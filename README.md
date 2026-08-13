@@ -39,6 +39,34 @@ contains:
 rebuilds that second notebook while copying the frozen payload and digest from
 the primary notebook.
 
+[fannie_projective_signature_holdout.ipynb](fannie_projective_signature_holdout.ipynb)
+tests the stronger reconstruction proposal on an anonymous 68,428-loan panel.
+It contains:
+
+- an exact stars-and-bars reduction of every binary fixed-inventory path to
+  its distress-run count and two endpoint bits;
+- a proof that only a projective transition cross-ratio is intrinsically
+  identifiable after conditioning on the inventory;
+- exhaustive integer audits through path length 12;
+- a 2000--2017 fit and 2018--2022 out-of-vintage validation split;
+- pooled and liability-specific projective operators;
+- a genuinely omitted target: the presence of a run of at least three
+  distressed months, evaluated by an exact marked partition;
+- whole-path, proper-score, Poisson-binomial calibration, and vintage-stability
+  diagnostics; and
+- a prespecified pass/fail table that reports a failed reconstruction rather
+  than converting partial score improvement into a covenant claim.
+
+[extract_binary_signature_panel.py](extract_binary_signature_panel.py)
+streams the public servicing file and rebuilds the anonymous
+sufficient-statistic panel.
+[build_projective_signature_notebook.py](build_projective_signature_notebook.py)
+embeds that panel in the notebook with a SHA-256 check.
+Pass the public monthly servicing CSV explicitly with the extractor's
+--source option; no machine-specific raw-data path is stored in the script.
+The public source used for the executed notebook has SHA-256
+03bfed4134ef833cae4931ca2a57f4e8297db3d0950b5c1f7c6822b039b0fbbd.
+
 ## Run
 
 ```bash
@@ -60,6 +88,9 @@ jupyter nbconvert \
 
 Replace the final filename with `fannie_latent_constraint_tomography.ipynb` to
 execute the constraint experiment.
+
+Replace it with fannie_projective_signature_holdout.ipynb to execute the
+projective-signature experiment.
 
 ## Main readout
 
@@ -99,10 +130,30 @@ liability assignment. Recovering an actual covenant would require a frozen
 out-of-sample prediction and subsequent institutional or documentary
 confirmation.
 
+## Projective-signature holdout readout
+
+The stronger reconstruction test does **not** pass:
+
+- 2 of 597 validation paths occupy a state absent from the fit sample, so the
+  strict unpenalized M1 and M2 whole-path scores are both negative infinity;
+- on their 595-path common support, M2 improves on M1 by 28.494 nats, but the
+  gain is concentrated in Standard DUS;
+- on 444 eligible omitted-target paths, M2 improves on M1 by 8.451 nats and
+  does so in every one of the ten acquisition-year-by-regime cells;
+- Standard DUS nevertheless records only 316 persistent-three paths against
+  an M2 plug-in 95% predictive set of 328--337; and
+- Pari Passu is calibrated, with 106 observed against a set of 102--106.
+
+The defensible conclusion is therefore narrower: the three-coordinate
+liability-associated signature has predictive information, but it is not a
+complete reconstruction. The result cannot by itself identify a covenant or a
+causal liability effect.
+
 ## Reproducibility boundary
 
-The notebook reproduces the reported analysis from the frozen matched cohort.
-It does not reproduce the separate extraction and matching pipeline from the
-roughly 5.4 million original monthly servicing rows. Hashes for those source
-artifacts and for the embedded analysis payload are recorded inside the
-notebook.
+The first two notebooks reproduce their reported analyses from the frozen
+matched cohort; they do not reproduce the separate matching pipeline from the
+roughly 5.4 million original monthly servicing rows. The third notebook embeds
+an independently extracted anonymous path-statistic panel, and its streaming
+extractor is included. Hashes for the embedded payloads are recorded inside the
+notebooks.
