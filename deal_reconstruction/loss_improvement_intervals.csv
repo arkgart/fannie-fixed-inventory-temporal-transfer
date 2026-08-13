@@ -1,0 +1,21 @@
+split,model,log_loss_improvement_vs_prevalence,cluster_bootstrap_lo,cluster_bootstrap_hi,cluster_unit
+test_2022_2026,vintage_only,0.008419277310836169,0.004272226394608547,0.012373488608417266,acquisition quarter
+test_2022_2026,collateral_only,0.002034524503781242,-0.004275440382134244,0.009266786761641615,acquisition quarter
+test_2022_2026,vintage_plus_collateral,0.005731248039107752,-0.0012785977377852509,0.013810283223690809,acquisition quarter
+test_2022_2026,note_terms_diagnostic,-0.002009251232729957,-0.015402023290935303,0.010390288911669602,acquisition quarter
+test_2022_2026,note_terms_without_prepayment,-0.010098849796909667,-0.0254651879708442,0.004365698477269676,acquisition quarter
+test_2022_2026,prepayment_signature_only,0.00119743729908505,-0.002777904736695842,0.0045382991668106104,acquisition quarter
+linked_deal_group_5fold,vintage_only,0.028255876913678632,,,"deal; 20 groups, descriptive only"
+linked_deal_group_5fold,collateral_only,0.030872112156170587,,,"deal; 20 groups, descriptive only"
+linked_deal_group_5fold,vintage_plus_collateral,0.0610139966813202,,,"deal; 20 groups, descriptive only"
+linked_deal_group_5fold,note_terms_diagnostic,0.08272721972191172,,,"deal; 20 groups, descriptive only"
+linked_deal_group_5fold,note_terms_without_prepayment,0.07099987689838555,,,"deal; 20 groups, descriptive only"
+linked_deal_group_5fold,prepayment_signature_only,0.013338298469992585,,,"deal; 20 groups, descriptive only"
+linked_deal_group_5fold,forbidden_documentary_metadata,-0.08162273300894027,,,"deal; 20 groups, descriptive only"
+linked_deal_forward,vintage_only,0.10202145418969341,0.030864030386708166,0.1950885053620582,held-out deal
+linked_deal_forward,collateral_only,0.05545708105556311,0.024184398219391272,0.09755636059430729,held-out deal
+linked_deal_forward,vintage_plus_collateral,0.14265686734944874,0.06389001910206991,0.2498476094058166,held-out deal
+linked_deal_forward,note_terms_diagnostic,0.1719780745511061,0.09252125797543347,0.27457481226519337,held-out deal
+linked_deal_forward,note_terms_without_prepayment,0.15537772988294873,0.0824578124901336,0.2537418642597393,held-out deal
+linked_deal_forward,prepayment_signature_only,0.03985837810216603,0.014704155934517415,0.07816909503946419,held-out deal
+linked_deal_forward,forbidden_documentary_metadata,0.15035979335566846,0.03039737052462985,0.2814634488109131,held-out deal

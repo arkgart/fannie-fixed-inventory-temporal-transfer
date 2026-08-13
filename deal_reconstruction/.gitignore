@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+loan_acquisition_raw_extract.parquet
+chronological_and_deal_predictions.parquet
+extraction_metadata.json
+audit_summary.json
+fannie_deal_reconstruction_from_loan_tapes_embedded.ipynb

@@ -1,0 +1,9 @@
+model,informative_deals,informative_transaction_units,conditional_loglik_gain_nats,stratified_within_deal_auc
+note_terms_diagnostic,9,6932,252.22270072858763,0.6747034084149475
+note_terms_without_prepayment,9,6932,238.8728947674717,0.6686072011206935
+vintage_plus_collateral,9,6932,123.85222410968308,0.6229865923663201
+collateral_only,9,6932,121.44675583318727,0.6226717647595746
+prepayment_signature_only,9,6932,17.65521423669081,0.5410401378124974
+vintage_only,9,6932,5.076875155213385,0.5114981694360409
+forbidden_documentary_metadata,9,6932,1.9850530945963492,0.5137162730290206
+prior_deal_prevalence,9,6932,-9.78594982825598e-12,0.5

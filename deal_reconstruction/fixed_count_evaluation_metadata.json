@@ -1,0 +1,7 @@
+{
+  "null": "uniform allocation of K Standard-DUS labels among the n loans in each held deal",
+  "alternative": "Fisher noncentral hypergeometric weights exp(out-of-sample model log-odds)",
+  "normalizer": "exact log-domain elementary-symmetric-polynomial recurrence",
+  "interpretation": "conditions away each deal's label count and every common deal-level odds factor; tests only within-deal allocation",
+  "warning": "The normal rank p-value treats loans as the exchangeable units under the fixed-count null. It is not a causal p-value and does not address unobserved loan-specific selection. The exact conditional log likelihood is the preferred reconstruction score."
+}
